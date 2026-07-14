@@ -1,0 +1,23 @@
+# Outputs
+*.mp4
+*.mp3
+*.webm
+*.m4a
+output/
+temp/
+downloads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Binarios locales
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
